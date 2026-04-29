@@ -1,0 +1,8 @@
+{
+  "name": "Guitar Assistant AI",
+  "description": "An AI-powered guitar companion featuring a chat assistant (English/Burmese), metronome, tuner, and a guitar course platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
